@@ -1,0 +1,28 @@
+<svg width="1600" height="1020" viewBox="0 0 1600 1020" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+    <path stroke="#ADB698" fill="none" stroke-opacity=".032" d="M0 46V0H46"/>
+  </pattern>
+  <path id="ridge" d="M-180 0C-42 94 -107 118 32 183S45 343 175 477 199 573 210 686 55 813 95 995 355 1090 324 1214"/>
+  <g id="lines">
+    <use href="#ridge"/>
+    <use href="#ridge" x="16" y="-9"/>
+    <use href="#ridge" x="32" y="-18"/>
+    <use href="#ridge" x="48" y="-27"/>
+    <use href="#ridge" x="64" y="-36"/>
+    <use href="#ridge" x="80" y="-45"/>
+  </g>
+  <g id="range">
+    <use href="#lines"/>
+    <use href="#lines" x="96" y="-54"/>
+    <use href="#lines" x="192" y="-108"/>
+    <use href="#lines" x="-96" y="54"/>
+    <use href="#lines" x="-192" y="108"/>
+  </g>
+</defs>
+<rect fill="url(#grid)" width="1600" height="1020"/>
+<g stroke="#98A481" stroke-opacity=".105" stroke-width="1" fill="none">
+  <use href="#range" transform="translate(-40 75)"/>
+  <use href="#range" transform="translate(1590 1080) rotate(174)"/>
+</g>
+</svg>
